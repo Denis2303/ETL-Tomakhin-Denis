@@ -1,0 +1,16 @@
+[2026-03-09T13:17:10.245+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: 02_replication.replicate_sessions scheduled__2026-03-09T12:30:00+00:00 [queued]>
+[2026-03-09T13:17:10.250+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: 02_replication.replicate_sessions scheduled__2026-03-09T12:30:00+00:00 [queued]>
+[2026-03-09T13:17:10.250+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-09T13:17:10.262+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): replicate_sessions> on 2026-03-09 12:30:00+00:00
+[2026-03-09T13:17:10.265+0000] {standard_task_runner.py:60} INFO - Started process 263 to run task
+[2026-03-09T13:17:10.267+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', '02_replication', 'replicate_sessions', 'scheduled__2026-03-09T12:30:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/02_replication.py', '--cfg-path', '/tmp/tmpgbrzfaz2']
+[2026-03-09T13:17:10.269+0000] {standard_task_runner.py:88} INFO - Job 6: Subtask replicate_sessions
+[2026-03-09T13:17:10.341+0000] {task_command.py:423} INFO - Running <TaskInstance: 02_replication.replicate_sessions scheduled__2026-03-09T12:30:00+00:00 [running]> on host 07de57d45392
+[2026-03-09T13:17:10.439+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='02_replication' AIRFLOW_CTX_TASK_ID='replicate_sessions' AIRFLOW_CTX_EXECUTION_DATE='2026-03-09T12:30:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-09T12:30:00+00:00'
+[2026-03-09T13:17:10.449+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2026-03-09T13:17:10.450+0000] {base.py:83} INFO - Using connection ID 'postgres_default' for task execution.
+[2026-03-09T13:17:10.470+0000] {logging_mixin.py:188} INFO - Загружено 50 сессий
+[2026-03-09T13:17:10.471+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-09T13:17:10.490+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=02_replication, task_id=replicate_sessions, execution_date=20260309T123000, start_date=20260309T131710, end_date=20260309T131710
+[2026-03-09T13:17:10.519+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-09T13:17:10.547+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

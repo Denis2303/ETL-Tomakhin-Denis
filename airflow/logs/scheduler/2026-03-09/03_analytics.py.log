@@ -1,0 +1,151 @@
+[2026-03-09T13:15:22.535+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:22.536+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:15:22.538+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.537+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:22.570+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:22.719+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.719+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:03_analytics
+[2026-03-09T13:15:22.726+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.726+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:03_analytics
+[2026-03-09T13:15:22.730+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.730+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:03_analytics
+[2026-03-09T13:15:22.730+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.730+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:15:22.740+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.740+0000] {dag.py:3058} INFO - Creating ORM DAG for 03_analytics
+[2026-03-09T13:15:22.748+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:22.748+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-08 03:00:00+00:00, run_after=2026-03-09 03:00:00+00:00
+[2026-03-09T13:15:22.763+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.233 seconds
+[2026-03-09T13:15:52.927+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:52.927+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:15:52.928+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:52.928+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:52.941+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:15:52.975+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:52.975+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:15:52.994+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:15:52.994+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-08 03:00:00+00:00, run_after=2026-03-09 03:00:00+00:00
+[2026-03-09T13:15:53.011+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.087 seconds
+[2026-03-09T13:16:23.192+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:23.193+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:16:23.194+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:23.194+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:23.209+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:23.241+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:23.241+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:16:23.259+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:23.259+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-08 03:00:00+00:00, run_after=2026-03-09 03:00:00+00:00
+[2026-03-09T13:16:23.281+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.091 seconds
+[2026-03-09T13:16:53.492+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:53.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:16:53.493+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:53.493+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:53.510+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:16:53.543+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:53.543+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:16:53.562+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:16:53.562+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-08 03:00:00+00:00, run_after=2026-03-09 03:00:00+00:00
+[2026-03-09T13:16:53.584+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.094 seconds
+[2026-03-09T13:17:23.763+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:23.764+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:17:23.765+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:23.764+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:23.777+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:23.800+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:23.800+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:17:23.814+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:23.814+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-08 03:00:00+00:00, run_after=2026-03-09 03:00:00+00:00
+[2026-03-09T13:17:23.833+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.072 seconds
+[2026-03-09T13:17:54.023+0000] {processor.py:161} INFO - Started process (PID=292) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:54.024+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:17:54.024+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:54.024+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:54.036+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:17:54.059+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:54.059+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:17:54.077+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:17:54.077+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:17:54.096+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.075 seconds
+[2026-03-09T13:18:24.292+0000] {processor.py:161} INFO - Started process (PID=307) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:24.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:18:24.293+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:24.293+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:24.304+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:24.330+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:24.330+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:18:24.349+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:24.349+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:18:24.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.077 seconds
+[2026-03-09T13:18:43.515+0000] {processor.py:161} INFO - Started process (PID=322) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:43.516+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:18:43.517+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:43.517+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:43.530+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:18:43.557+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:43.557+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:18:43.572+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:18:43.572+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:18:43.589+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.076 seconds
+[2026-03-09T13:19:13.828+0000] {processor.py:161} INFO - Started process (PID=337) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:13.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:19:13.829+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:13.829+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:13.839+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:13.861+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:13.861+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:19:13.876+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:13.876+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:19:13.892+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.065 seconds
+[2026-03-09T13:19:44.098+0000] {processor.py:161} INFO - Started process (PID=352) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:44.099+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:19:44.099+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:44.099+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:44.112+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:19:44.141+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:44.141+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:19:44.161+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:19:44.161+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:19:44.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.088 seconds
+[2026-03-09T13:20:14.375+0000] {processor.py:161} INFO - Started process (PID=367) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:14.376+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:20:14.377+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:14.376+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:14.388+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:14.420+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:14.420+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:20:14.436+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:14.436+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:20:14.455+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.081 seconds
+[2026-03-09T13:20:44.689+0000] {processor.py:161} INFO - Started process (PID=382) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:44.689+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:20:44.690+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:44.690+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:44.700+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:20:44.750+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:44.750+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:20:44.802+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:20:44.802+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:20:44.838+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.151 seconds
+[2026-03-09T13:21:15.225+0000] {processor.py:161} INFO - Started process (PID=417) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:15.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:21:15.226+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:15.226+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:15.239+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:15.267+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:15.267+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:21:15.284+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:15.284+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:21:15.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.085 seconds
+[2026-03-09T13:21:21.263+0000] {processor.py:161} INFO - Started process (PID=422) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:21.264+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:21:21.264+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:21.264+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:21.280+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:21.305+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:21.305+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:21:21.320+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:21.320+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:21:21.340+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.079 seconds
+[2026-03-09T13:21:51.601+0000] {processor.py:161} INFO - Started process (PID=437) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:51.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:21:51.602+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:51.602+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:51.615+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:21:51.640+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:51.639+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:21:51.655+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:21:51.655+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:21:51.674+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.075 seconds
+[2026-03-09T13:22:21.870+0000] {processor.py:161} INFO - Started process (PID=452) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:21.871+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:22:21.872+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:21.871+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:21.882+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:21.905+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:21.905+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:22:21.921+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:21.921+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:22:21.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.069 seconds
+[2026-03-09T13:22:52.110+0000] {processor.py:161} INFO - Started process (PID=467) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:52.111+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:22:52.111+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:52.111+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:52.121+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:22:52.144+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:52.144+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:22:52.160+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:22:52.160+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:22:52.178+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.070 seconds
+[2026-03-09T13:23:22.350+0000] {processor.py:161} INFO - Started process (PID=482) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:22.350+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:23:22.351+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:22.351+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:22.361+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:22.385+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:22.385+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:23:22.402+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:22.401+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:23:22.420+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.072 seconds
+[2026-03-09T13:23:52.585+0000] {processor.py:161} INFO - Started process (PID=497) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:52.585+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:23:52.586+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:52.586+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:52.596+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:23:52.620+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:52.619+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:23:52.635+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:23:52.635+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:23:52.652+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.069 seconds
+[2026-03-09T13:24:22.816+0000] {processor.py:161} INFO - Started process (PID=512) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:22.817+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:24:22.817+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:22.817+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:22.828+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:22.853+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:22.853+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:24:22.871+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:22.871+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:24:22.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.076 seconds
+[2026-03-09T13:24:53.066+0000] {processor.py:161} INFO - Started process (PID=527) to work on /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:53.066+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/03_analytics.py for tasks to queue
+[2026-03-09T13:24:53.067+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:53.067+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:53.080+0000] {processor.py:840} INFO - DAG(s) '03_analytics' retrieved from /opt/airflow/dags/03_analytics.py
+[2026-03-09T13:24:53.107+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:53.107+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-09T13:24:53.122+0000] {logging_mixin.py:188} INFO - [2026-03-09T13:24:53.122+0000] {dag.py:3823} INFO - Setting next_dagrun for 03_analytics to 2026-03-09 03:00:00+00:00, run_after=2026-03-10 03:00:00+00:00
+[2026-03-09T13:24:53.141+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/03_analytics.py took 0.077 seconds

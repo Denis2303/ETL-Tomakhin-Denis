@@ -1,0 +1,207 @@
+[2026-03-09T13:15:22.379+0000] {manager.py:469} INFO - Processing files using up to 2 processes at a time 
+[2026-03-09T13:15:22.379+0000] {manager.py:470} INFO - Process each file at most once every 30 seconds
+[2026-03-09T13:15:22.379+0000] {manager.py:471} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-03-09T13:15:22.380+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-09T13:15:22.412+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-09T13:15:22.552+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/01_generate_data.py                           0           0
+/opt/airflow/dags/02_replication.py      194  0.04s             0           0
+/opt/airflow/dags/03_analytics.py        191  0.05s             0           0
+================================================================================
+[2026-03-09T13:15:52.925+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.19s           2026-03-09T13:15:22
+/opt/airflow/dags/02_replication.py      209  0.00s             1           0  0.27s           2026-03-09T13:15:22
+/opt/airflow/dags/03_analytics.py        206  0.01s             1           0  0.27s           2026-03-09T13:15:22
+================================================================================
+[2026-03-09T13:16:23.190+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.12s           2026-03-09T13:15:53
+/opt/airflow/dags/02_replication.py      224  0.00s             1           0  0.12s           2026-03-09T13:15:53
+/opt/airflow/dags/03_analytics.py        221  0.01s             1           0  0.10s           2026-03-09T13:15:53
+================================================================================
+[2026-03-09T13:16:53.489+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.12s           2026-03-09T13:16:23
+/opt/airflow/dags/02_replication.py      239  0.00s             1           0  0.14s           2026-03-09T13:16:23
+/opt/airflow/dags/03_analytics.py        236  0.01s             1           0  0.11s           2026-03-09T13:16:23
+================================================================================
+[2026-03-09T13:17:23.762+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.12s           2026-03-09T13:16:53
+/opt/airflow/dags/02_replication.py      276  0.00s             1           0  0.13s           2026-03-09T13:16:53
+/opt/airflow/dags/03_analytics.py        273  0.01s             1           0  0.11s           2026-03-09T13:16:53
+================================================================================
+[2026-03-09T13:17:54.021+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.10s           2026-03-09T13:17:23
+/opt/airflow/dags/02_replication.py      295  0.00s             1           0  0.11s           2026-03-09T13:17:23
+/opt/airflow/dags/03_analytics.py        292  0.01s             1           0  0.09s           2026-03-09T13:17:23
+================================================================================
+[2026-03-09T13:18:24.291+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.13s           2026-03-09T13:17:54
+/opt/airflow/dags/02_replication.py      310  0.00s             1           0  0.11s           2026-03-09T13:17:54
+/opt/airflow/dags/03_analytics.py        307  0.01s             1           0  0.09s           2026-03-09T13:17:54
+================================================================================
+[2026-03-09T13:18:54.615+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py    330  0.00s             1           0  0.11s           2026-03-09T13:18:24
+/opt/airflow/dags/02_replication.py      327  0.01s             1           0  0.12s           2026-03-09T13:18:24
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:18:43
+================================================================================
+[2026-03-09T13:19:24.883+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py    345  0.00s             1           0  0.12s           2026-03-09T13:18:54
+/opt/airflow/dags/02_replication.py      342  0.01s             1           0  0.12s           2026-03-09T13:18:54
+/opt/airflow/dags/03_analytics.py                               1           0  0.08s           2026-03-09T13:19:13
+================================================================================
+[2026-03-09T13:19:55.158+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py    360  0.00s             1           0  0.12s           2026-03-09T13:19:24
+/opt/airflow/dags/02_replication.py      357  0.01s             1           0  0.12s           2026-03-09T13:19:24
+/opt/airflow/dags/03_analytics.py                               1           0  0.10s           2026-03-09T13:19:44
+================================================================================
+[2026-03-09T13:20:22.407+0000] {manager.py:738} INFO - Searching for files in /opt/airflow/dags
+[2026-03-09T13:20:22.427+0000] {manager.py:741} INFO - There are 3 files in /opt/airflow/dags
+[2026-03-09T13:20:25.461+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py    375  0.00s             1           0  0.12s           2026-03-09T13:19:55
+/opt/airflow/dags/02_replication.py      372  0.01s             1           0  0.13s           2026-03-09T13:19:55
+/opt/airflow/dags/03_analytics.py                               1           0  0.10s           2026-03-09T13:20:14
+================================================================================
+[2026-03-09T13:20:55.886+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.12s           2026-03-09T13:20:51
+/opt/airflow/dags/02_replication.py      402  0.00s             1           0  0.14s           2026-03-09T13:20:25
+/opt/airflow/dags/03_analytics.py                               1           0  0.17s           2026-03-09T13:20:44
+================================================================================
+[2026-03-09T13:21:26.371+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.12s           2026-03-09T13:21:22
+/opt/airflow/dags/02_replication.py                             1           0  0.13s           2026-03-09T13:21:11
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:21:21
+================================================================================
+[2026-03-09T13:21:56.705+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.13s           2026-03-09T13:21:52
+/opt/airflow/dags/02_replication.py                             1           0  0.12s           2026-03-09T13:21:41
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:21:51
+================================================================================
+[2026-03-09T13:22:26.969+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.10s           2026-03-09T13:22:22
+/opt/airflow/dags/02_replication.py                             1           0  0.13s           2026-03-09T13:22:11
+/opt/airflow/dags/03_analytics.py                               1           0  0.08s           2026-03-09T13:22:21
+================================================================================
+[2026-03-09T13:22:57.207+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.10s           2026-03-09T13:22:53
+/opt/airflow/dags/02_replication.py                             1           0  0.12s           2026-03-09T13:22:42
+/opt/airflow/dags/03_analytics.py                               1           0  0.08s           2026-03-09T13:22:52
+================================================================================
+[2026-03-09T13:23:27.454+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.11s           2026-03-09T13:23:23
+/opt/airflow/dags/02_replication.py                             1           0  0.11s           2026-03-09T13:23:12
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:23:22
+================================================================================
+[2026-03-09T13:23:57.682+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.11s           2026-03-09T13:23:53
+/opt/airflow/dags/02_replication.py                             1           0  0.12s           2026-03-09T13:23:42
+/opt/airflow/dags/03_analytics.py                               1           0  0.08s           2026-03-09T13:23:52
+================================================================================
+[2026-03-09T13:24:27.921+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.11s           2026-03-09T13:24:23
+/opt/airflow/dags/02_replication.py                             1           0  0.13s           2026-03-09T13:24:12
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:24:22
+================================================================================
+[2026-03-09T13:24:58.169+0000] {manager.py:879} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                              PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/01_generate_data.py                           1           0  0.11s           2026-03-09T13:24:54
+/opt/airflow/dags/02_replication.py                             1           0  0.12s           2026-03-09T13:24:43
+/opt/airflow/dags/03_analytics.py                               1           0  0.09s           2026-03-09T13:24:53
+================================================================================
